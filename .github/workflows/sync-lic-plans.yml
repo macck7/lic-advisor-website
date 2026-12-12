@@ -1,0 +1,37 @@
+name: Sync Active LIC Plans
+
+on:
+  schedule:
+    # Runs every Monday at 00:30 UTC (06:00 IST)
+    - cron: "30 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync plans from licindia.in
+        run: python3 scripts/sync_lic_plans.py
+
+      - name: Commit updated plans.json if changed
+        run: |
+          if git diff --quiet data/plans.json; then
+            echo "No plan changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/plans.json
+          git commit -m "chore: sync active LIC plans from licindia.in"
+          git push
