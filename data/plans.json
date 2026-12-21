@@ -1,12 +1,240 @@
 {
   "source": "https://licindia.in",
-  "lastSynced": "2026-12-14",
-  "totalPlans": 10,
+  "lastSynced": "2026-12-21",
+  "totalPlans": 38,
   "groups": {
-    "protection": [],
-    "child": [],
-    "endowment": [],
-    "money_back": [],
+    "protection": [
+      {
+        "name": "LIC’s Digi Term",
+        "planNo": "876",
+        "uin": "512N356V02",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-digi-term-876-512n356v01"
+      },
+      {
+        "name": "LIC’s Digi Credit Life",
+        "planNo": "878",
+        "uin": "512N358V01",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-digi-credit-life-878-512n358v01"
+      },
+      {
+        "name": "LIC’s Yuva Credit Life",
+        "planNo": "877",
+        "uin": "512N357V01",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-yuva-credit-life-877-512n357v01"
+      },
+      {
+        "name": "LIC’s Yuva Term",
+        "planNo": "875",
+        "uin": "512N355V02",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-yuva-term-875-512n355v01"
+      },
+      {
+        "name": "LIC's New Tech-Term",
+        "planNo": "954",
+        "uin": "512N351V02",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-new-tech-term-954-512n351v01"
+      },
+      {
+        "name": "LIC's Saral Jeevan Bima",
+        "planNo": "859",
+        "uin": "512N341V01",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-saral-jeevan-bima"
+      },
+      {
+        "name": "LIC’s Bima Kavach",
+        "planNo": "887",
+        "uin": "512N360V01",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-bima-kavach"
+      },
+      {
+        "name": "LIC’s Jeevan Raksha",
+        "planNo": "894",
+        "uin": "512N368V01",
+        "group": "protection",
+        "sourceCategory": "term",
+        "url": "https://licindia.in/web/guest/lic-s-jeevan-raksha"
+      }
+    ],
+    "child": [
+      {
+        "name": "LIC's Amritbaal",
+        "planNo": "774",
+        "uin": "512N365V02",
+        "group": "child",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-amritbaal-774%09512n365v02"
+      },
+      {
+        "name": "LIC's New Children's Money Back Plan",
+        "planNo": "732",
+        "uin": "512N296V03",
+        "group": "child",
+        "sourceCategory": "money_back",
+        "url": "https://licindia.in/web/guest/lic-s-new-children-s-money-back-plan"
+      },
+      {
+        "name": "LIC's Jeevan Tarun",
+        "planNo": "734",
+        "uin": "512N299V03",
+        "group": "child",
+        "sourceCategory": "money_back",
+        "url": "https://licindia.in/web/guest/lic-s-jeevan-tarun"
+      }
+    ],
+    "endowment": [
+      {
+        "name": "LIC's Single Premium Endowment Plan",
+        "planNo": "717",
+        "uin": "512N283V03",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-single-premium-endowment-plan-717-512n283v03"
+      },
+      {
+        "name": "LIC's New Endowment Plan",
+        "planNo": "714",
+        "uin": "512N277V03",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-new-endowment-plan-714-512n277v03"
+      },
+      {
+        "name": "LIC's New Jeevan Anand",
+        "planNo": "715",
+        "uin": "512N279V03",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-new-jeevan-anand-715%09512n279v03"
+      },
+      {
+        "name": "LIC's Jeevan Lakshya",
+        "planNo": "733",
+        "uin": "512N297V03",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-jeevan-lakshya-733-512n297v03"
+      },
+      {
+        "name": "LIC's Jeevan Labh Plan",
+        "planNo": "736",
+        "uin": "512N304V03",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-jeevan-labh-plan-736-512n304v03"
+      },
+      {
+        "name": "LIC’s Nav Jeevan Shree",
+        "planNo": "912",
+        "uin": "512N387V02",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-nav-jeevan-shree-plan-no.912-1"
+      },
+      {
+        "name": "LIC's Bima Lakshmi",
+        "planNo": "881",
+        "uin": "512N389V01",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-bima-lakshmi-881-512n389v01"
+      },
+      {
+        "name": "LIC’s New Jeevan Sathi - Single Premium",
+        "planNo": "888",
+        "uin": "512N393V01",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-new-jeevan-sathi-single-premium-"
+      },
+      {
+        "name": "LIC’s New Jeevan Sathi - Limited Premium",
+        "planNo": "889",
+        "uin": "512N394V01",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-new-jeevan-sathi-limited-premium-"
+      },
+      {
+        "name": "LIC's New Bima Jyoti",
+        "planNo": "890",
+        "uin": "512N395V01",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-new-bima-jyoti"
+      },
+      {
+        "name": "LIC’s Bima Platinum",
+        "planNo": "770",
+        "uin": "512N397V01",
+        "group": "endowment",
+        "sourceCategory": "endowment",
+        "url": "https://licindia.in/web/guest/lic-s-bima-platinum2"
+      },
+      {
+        "name": "LIC's Jeevan Umang",
+        "planNo": "745",
+        "uin": "512N312V03",
+        "group": "endowment",
+        "sourceCategory": "whole_life",
+        "url": "https://licindia.in/web/guest/lic-sjeevanumang-745%09512n312v03"
+      },
+      {
+        "name": "LIC's Jeevan Utsav",
+        "planNo": "771",
+        "uin": "512N363V02",
+        "group": "endowment",
+        "sourceCategory": "whole_life",
+        "url": "https://licindia.in/web/guest/lic-s-jeevan-utsav2"
+      },
+      {
+        "name": "LIC's Jeevan Utsav Single Premium",
+        "planNo": "883",
+        "uin": "512N392V01",
+        "group": "endowment",
+        "sourceCategory": "whole_life",
+        "url": "https://licindia.in/web/guest/lic-s-jeevan-utsav-single-premium"
+      }
+    ],
+    "money_back": [
+      {
+        "name": "LIC’s Bima Shree",
+        "planNo": "748",
+        "uin": "512N316V03",
+        "group": "money_back",
+        "sourceCategory": "money_back",
+        "url": "https://licindia.in/web/guest/lic-s-bima-shree"
+      },
+      {
+        "name": "LIC's New Money Back Plan- 20 Years",
+        "planNo": "720",
+        "uin": "512N280V03",
+        "group": "money_back",
+        "sourceCategory": "money_back",
+        "url": "https://licindia.in/web/guest/lic-s-new-money-back-plan-20-years"
+      },
+      {
+        "name": "LIC's New Money Back Plan-25 years",
+        "planNo": "721",
+        "uin": "512N278V03",
+        "group": "money_back",
+        "sourceCategory": "money_back",
+        "url": "https://licindia.in/web/guest/lic-s-new-money-back-plan-25-years"
+      }
+    ],
     "retirement": [
       {
         "name": "LIC's New Pension Plus",
